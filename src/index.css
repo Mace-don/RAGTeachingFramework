@@ -310,9 +310,10 @@ body {
 /* Feature/info cards grid */
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin-bottom: 24px;
+  width: 100%;
 }
 
 .info-card {

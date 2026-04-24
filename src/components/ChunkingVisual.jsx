@@ -248,7 +248,8 @@ export default function ChunkingVisual() {
           <div style={{ flex: 1, padding: '18px 22px', overflow: 'auto' }}>
             <AnimatePresence mode="wait">
               <motion.div key={`${docKey}-${size}-${overlap}`}
-                initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.2 }}>
+                initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+                transition={{ duration: 0.2 }}>
                 <AnnotatedDoc text={doc.text} chunks={chunks} hovered={hovered} />
               </motion.div>
             </AnimatePresence>
